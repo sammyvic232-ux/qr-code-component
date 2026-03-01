@@ -10,7 +10,7 @@
     "build-css": "tailwindcss -i ./input.css -o ./output.css",
     "watch-css": "tailwindcss -i ./input.css -o ./output.css --watch",
     "dev": "tailwindcss -i ./input.css -o ./output.css --watch",
-    "prettier": "prettier --write **/*.{html,css,js}"
+    "prettizer": "prettier --write **/*.{html,css,js}"
   },
   "devDependencies": {
     "live-server": "^1.2.2",
